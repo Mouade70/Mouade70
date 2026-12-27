@@ -17,7 +17,7 @@
 
 **Mouade** is a builder who ships real, working products — not pretty shells hiding unfinished engines. The work sits where applied AI, interface design, and open source meet: local-first intelligence where possible, honest uncertainty where a model is guessing, and interfaces that feel native, refined, and fast.
 
-**Merry Christmas and Happy New Year.** Wishing you a season of calm builds, clean interfaces, and software that actually ships.
+**Happy New Year 2027.** Wishing you a year of calm builds, clean interfaces, and software that actually ships.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Mouade70/OpenVault-/main/docs/screenshots/home.svg" alt="OpenVault home — Liquid Glass discovery platform" width="720">
