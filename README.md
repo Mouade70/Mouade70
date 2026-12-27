@@ -3,35 +3,50 @@
 </p>
 
 <p align="center">
-  <strong>AI applications · React &amp; React Native · UI/UX design · Open source</strong>
+  <strong>I turn ideas into real, working products.</strong>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-Building%20real%20products-0b7285?style=flat-square" alt="Focus: building real products">
-  <img src="https://img.shields.io/badge/Design-Liquid%20Glass%20%2F%20Apple--inspired-146b8a?style=flat-square" alt="Design: Liquid Glass, Apple-inspired">
-  <img src="https://img.shields.io/badge/Open%20source-Free%20tools%2C%20real%20engines-166534?style=flat-square" alt="Open source">
+  <img src="https://img.shields.io/badge/Focus-AI%20applications-0b7285?style=flat-square" alt="Focus: AI applications">
+  <img src="https://img.shields.io/badge/Stack-React%20%2F%20React%20Native-146b8a?style=flat-square" alt="Stack: React and React Native">
+  <img src="https://img.shields.io/badge/Design-UI%2FUX%20%C2%B7%20Liquid%20Glass-166534?style=flat-square" alt="Design: UI/UX, Liquid Glass">
   <img src="https://img.shields.io/github/followers/Mouade70?style=flat-square&color=0b7285" alt="GitHub followers">
 </p>
 
 ---
 
+**Mouade** is a builder who ships real, working products — not pretty shells hiding unfinished engines. The work sits where applied AI, interface design, and open source meet: local-first intelligence where possible, honest uncertainty where a model is guessing, and interfaces that feel native, refined, and fast.
+
 **Merry Christmas and Happy New Year.** Wishing you a season of calm builds, clean interfaces, and software that actually ships.
 
-I build real, working products — not pretty shells hiding unfinished engines. My work sits where applied AI, interface design, and open source meet: local-first intelligence where possible, honest uncertainty where a model is guessing, and interfaces that feel native, refined, and fast.
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Mouade70/OpenVault-/main/docs/screenshots/home.svg" alt="OpenVault home — Liquid Glass discovery platform" width="720">
+</p>
 
-## What I do
+<sub>OpenVault, live. Some cover art may load from external sources in your browser.</sub>
+
+## Why work this way?
+
+| Problem | How others solve it | How I solve it |
+|---------|--------------------|----------------|
+| AI demos that look finished but do nothing | Mock data, placeholder buttons, invented confidence | Real engines, explained fallbacks, honest limits |
+| Generic, template-looking interfaces | Default component-library look everywhere | Apple-inspired Liquid Glass, fine detail, real icons |
+| Tools locked behind paywalls and accounts | Paid tiers for basic discovery | Free, open source, local-first where possible |
+| READMEs that oversell | Hard-coded numbers that go stale | Verified counts and live badges |
+
+## What I build
 
 - **AI applications** — practical AI features with real engines, explained fallbacks, and no mock functionality.
-- **Web &amp; mobile** — React, TypeScript, React Native, and PWAs that work offline-first when it matters.
-- **UI/UX design** — Apple-inspired, Liquid Glass interfaces with fine detail, real icons, and motion with purpose.
+- **Web & mobile** — React, TypeScript, React Native, and PWAs that work offline-first when it matters.
+- **UI/UX design** — Apple-inspired, Liquid Glass interfaces with motion that has a purpose.
 - **Open source** — free tools and resources, documented properly and shipped publicly.
 
 ## Featured work
 
 | Project | What it is | Live |
 |---------|------------|------|
-| **[OpenVault](https://github.com/Mouade70/OpenVault-)** | Open-source discovery platform for AI models, developer tools, apps, games, prompts, and agent skills — with deals, open-source alternatives, and smart recommendations. | [openvault-orcin.vercel.app](https://openvault-orcin.vercel.app) |
-| **[PlantCare AI](https://github.com/Mouade70/plantcare-ai)** | Plant disease screening PWA with an on-device engine plus optional cloud and local-server engines, in English and French. | [plantcare-ai-mu.vercel.app](https://plantcare-ai-mu.vercel.app) |
+| **[OpenVault](https://github.com/Mouade70/OpenVault-)** | Open-source discovery platform for AI models, developer tools, apps, games, prompts, and agent skills — 1,875 records, with deals, open-source alternatives, and smart recommendations. | [openvault-orcin.vercel.app](https://openvault-orcin.vercel.app) |
+| **[PlantCare AI](https://github.com/Mouade70/plantcare-ai)** | Plant disease screening PWA (v2.0.2) with an on-device engine plus optional cloud and local-server engines, in English and French. | [plantcare-ai-mu.vercel.app](https://plantcare-ai-mu.vercel.app) |
 
 <p align="center">
   <img src="https://img.shields.io/badge/OpenVault-1%2C875%20records-0b7285?style=flat-square" alt="OpenVault records">
@@ -39,6 +54,25 @@ I build real, working products — not pretty shells hiding unfinished engines. 
   <img src="https://img.shields.io/github/stars/Mouade70/plantcare-ai?style=flat-square&color=166534" alt="PlantCare AI stars">
   <img src="https://img.shields.io/github/license/Mouade70/plantcare-ai?style=flat-square&color=146b8a" alt="PlantCare AI license">
 </p>
+
+## Quick start — explore in 3 steps
+
+1. Open **[OpenVault](https://openvault-orcin.vercel.app)** and search for a tool, game, or AI model.
+2. Try the **alternatives** tool: give it a platform, get open-source alternatives.
+3. Open **[PlantCare AI](https://plantcare-ai-mu.vercel.app)** and run the on-device analysis self-test in Settings.
+
+## How I work
+
+```mermaid
+flowchart LR
+    A[Idea] --> B[Spec and honest feasibility check]
+    B --> C[Build the real engine first]
+    C --> D[Design the interface around it]
+    D --> E[Test as a real user]
+    E --> F[Ship, document, iterate]
+```
+
+Understanding before memorisation, working product over impressive demo, and verification from the user's side of the screen before anything is called done.
 
 ## Stack
 
@@ -64,14 +98,16 @@ I build real, working products — not pretty shells hiding unfinished engines. 
 
 ## Principles
 
-- Working product over impressive demo.
-- Honest limits over invented confidence.
-- Clean interfaces, clean repositories.
-- Free and open source first; paid only with a reason.
+| Principle | In practice |
+|-----------|-------------|
+| Working product over impressive demo | No mock functionality, no placeholder buttons |
+| Honest limits over invented confidence | Predictions labelled as screening, never as certainty |
+| Clean interfaces, clean repositories | Real icons, no leftover files, documented stack |
+| Free and open source first | Paid only with a reason and a free alternative named |
 
-## Contact
+## Contributing & contact
 
-GitHub is the best place to reach me — open an issue on a project, or start a discussion there.
+Contributions and feedback are welcome — please open an issue on the project first to discuss what you would like to change. GitHub is the best place to reach me.
 
 <p align="center">
   <sub>Clean interfaces · Local-first intelligence · Software that ships</sub>
